@@ -6,13 +6,13 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-**LeetCode total: 109** (Easy 28 | Medium 54 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
+**LeetCode total: 110** (Easy 29 | Medium 54 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
 Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 1 | 1 | 0 | 0 |
+| 2 | 2 | 0 | 0 |
 
 *Last updated: 22 Dec 2026*
 
@@ -42,7 +42,7 @@ Logged in this repo (since 22 Dec 2026):
 |------|---------|---------|------------|----------|
 | 22 Dec | [Two Sum (brute force)](https://leetcode.com/problems/two-sum/) | Brute force | Easy | [Code](arrays/TwoSum.java) |
 | 22 Dec | [Two Sum (hashmap)](https://leetcode.com/problems/two-sum/) | Hashing | Easy | [Code](hashing/TwoSumHashMap.java) |
-
+| 22 Dec | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | Easy | [Code](strings/MergeStringsAlternately.java) |
 
 ## Patterns covered
 
