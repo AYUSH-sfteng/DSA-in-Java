@@ -41,6 +41,7 @@ Logged in this repo (since 22 Dec 2026):
 | Date | Problem | Pattern | Difficulty | Solution |
 |------|---------|---------|------------|----------|
 | 22 Dec | [Two Sum (brute force)](https://leetcode.com/problems/two-sum/) | Brute force | Easy | [Code](arrays/TwoSum.java) |
+| 22 Dec | [Two Sum (hashmap)](https://leetcode.com/problems/two-sum/) | Hashing | Easy | [Code](hashing/TwoSumHashMap.java) |
 
 
 ## Patterns covered
