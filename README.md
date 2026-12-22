@@ -6,11 +6,15 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-| Total solved | Easy | Medium | Hard |
-|:---:|:---:|:---:|:---:|
-| 0 | 0 | 0 | 0 |
+**LeetCode total: 109** (Easy 28 | Medium 54 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
-*Last updated: 15 Dec 2026*
+Logged in this repo (since 22 Dec 2026):
+
+| Total | Easy | Medium | Hard |
+|:---:|:---:|:---:|:---:|
+| 1 | 1 | 0 | 0 |
+
+*Last updated: 22 Dec 2026*
 
 ## Approach
 
@@ -36,6 +40,7 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 | Date | Problem | Pattern | Difficulty | Solution |
 |------|---------|---------|------------|----------|
+| 22 Dec | [Two Sum (brute force)](https://leetcode.com/problems/two-sum/) | Brute force | Easy | [Code](arrays/TwoSum.java) |
 
 
 ## Patterns covered
