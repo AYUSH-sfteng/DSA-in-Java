@@ -12,9 +12,9 @@ Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 3 | 3 | 0 | 0 |
+| 4 | 4 | 0 | 0 |
 
-*Last updated: 23 Dec 2026*
+*Last updated: 24 Dec 2026*
 
 ## Approach
 
@@ -44,6 +44,7 @@ Logged in this repo (since 22 Dec 2026):
 | 22 Dec | [Two Sum (hashmap)](https://leetcode.com/problems/two-sum/) | Hashing | Easy | [Code](hashing/TwoSumHashMap.java) |
 | 22 Dec | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | Two Pointers | Easy | [Code](strings/MergeStringsAlternately.java) |
 | 23 Dec | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | String, GCD | Easy | [Code](strings/GcdOfStrings.java) |
+| 24 Dec | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Array | Easy | [Code](arrays/KidsWithCandies.java) |
 
 ## Patterns covered
 
