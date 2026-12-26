@@ -12,9 +12,9 @@ Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 5 | 5 | 0 | 0 |
+| 6 | 6 | 0 | 0 |
 
-*Last updated: 25 Dec 2026*
+*Last updated: 26 Dec 2026*
 
 ## Approach
 
@@ -46,6 +46,7 @@ Logged in this repo (since 22 Dec 2026):
 | 23 Dec | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | String, GCD | Easy | [Code](strings/GcdOfStrings.java) |
 | 24 Dec | [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) | Array | Easy | [Code](arrays/KidsWithCandies.java) |
 | 25 Dec | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Greedy | Easy | [Code](arrays/CanPlaceFlowers.java) |
+| 26 Dec | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Two Pointers | Easy | [Code](strings/ReverseVowels.java) |
 
 ## Patterns covered
 
