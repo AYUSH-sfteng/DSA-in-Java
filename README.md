@@ -12,9 +12,9 @@ Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 7 | 6 | 1 | 0 |
+| 8 | 6 | 2 | 0 |
 
-*Last updated: 27 Dec 2026*
+*Last updated: 28 Dec 2026*
 
 ## Approach
 
@@ -48,6 +48,7 @@ Logged in this repo (since 22 Dec 2026):
 | 25 Dec | [Can Place Flowers](https://leetcode.com/problems/can-place-flowers/) | Greedy | Easy | [Code](arrays/CanPlaceFlowers.java) |
 | 26 Dec | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Two Pointers | Easy | [Code](strings/ReverseVowels.java) |
 | 27 Dec | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Strings | Medium | [Code](strings/ReverseWords.java) |
+| 28 Dec | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Prefix/Suffix | Medium | [Code](arrays/ProductExceptSelf.java) |
 
 ## Patterns covered
 
