@@ -6,7 +6,7 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-**LeetCode total: 115** (Easy 33 | Medium 55 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
+**LeetCode total: 116** (Easy 33 | Medium 56 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
 Logged in this repo (since 22 Dec 2026):
 
