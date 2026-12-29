@@ -6,15 +6,15 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-**LeetCode total: 116** (Easy 33 | Medium 56 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
+**LeetCode total: 117** (Easy 33 | Medium 57 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
 Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 8 | 6 | 2 | 0 |
+| 9 | 6 | 3 | 0 |
 
-*Last updated: 28 Dec 2026*
+*Last updated: 29 Dec 2026*
 
 ## Approach
 
@@ -49,6 +49,7 @@ Logged in this repo (since 22 Dec 2026):
 | 26 Dec | [Reverse Vowels of a String](https://leetcode.com/problems/reverse-vowels-of-a-string/) | Two Pointers | Easy | [Code](strings/ReverseVowels.java) |
 | 27 Dec | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Strings | Medium | [Code](strings/ReverseWords.java) |
 | 28 Dec | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Prefix/Suffix | Medium | [Code](arrays/ProductExceptSelf.java) |
+| 29 Dec | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Greedy | Medium | [Code](arrays/IncreasingTriplet.java) |
 
 ## Patterns covered
 
