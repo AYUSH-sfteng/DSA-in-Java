@@ -6,15 +6,15 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-**LeetCode total: 117** (Easy 33 | Medium 57 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
+**LeetCode total: 118** (Easy 33 | Medium 58 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
 Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 9 | 6 | 3 | 0 |
+| 10 | 6 | 4 | 0 |
 
-*Last updated: 29 Dec 2026*
+*Last updated: 30 Dec 2026*
 
 ## Approach
 
@@ -50,6 +50,7 @@ Logged in this repo (since 22 Dec 2026):
 | 27 Dec | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | Strings | Medium | [Code](strings/ReverseWords.java) |
 | 28 Dec | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Prefix/Suffix | Medium | [Code](arrays/ProductExceptSelf.java) |
 | 29 Dec | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Greedy | Medium | [Code](arrays/IncreasingTriplet.java) |
+| 30 Dec | [String Compression](https://leetcode.com/problems/string-compression/) | Two Pointers | Medium | [Code](strings/StringCompression.java) |
 
 ## Patterns covered
 
