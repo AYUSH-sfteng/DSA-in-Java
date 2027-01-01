@@ -6,15 +6,15 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-**LeetCode total: 119** (Easy 34 | Medium 58 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
+**LeetCode total: 120** (Easy 35 | Medium 58 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
 Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 11 | 7 | 4 | 0 |
+| 12 | 8 | 4 | 0 |
 
-*Last updated: 31 Dec 2026*
+*Last updated: 01 Jan 2027*
 
 ## Approach
 
@@ -52,6 +52,7 @@ Logged in this repo (since 22 Dec 2026):
 | 29 Dec | [Increasing Triplet Subsequence](https://leetcode.com/problems/increasing-triplet-subsequence/) | Greedy | Medium | [Code](arrays/IncreasingTriplet.java) |
 | 30 Dec | [String Compression](https://leetcode.com/problems/string-compression/) | Two Pointers | Medium | [Code](strings/StringCompression.java) |
 | 31 Dec | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | Easy | [Code](arrays/MoveZeroes.java) |
+| 1 Jan | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Two Pointers | Easy | [Code](strings/IsSubsequence.java) |
 
 ## Patterns covered
 
