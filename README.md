@@ -6,15 +6,15 @@ Daily problem-solving log. I solve problems on LeetCode in Java, note the patter
 
 ## Progress
 
-**LeetCode total: 120** (Easy 35 | Medium 58 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
+**LeetCode total: 121** (Easy 35 | Medium 59 | Hard 27) | [My LeetCode profile](https://leetcode.com/u/Ayush-leetcoder/)
 
 Logged in this repo (since 22 Dec 2026):
 
 | Total | Easy | Medium | Hard |
 |:---:|:---:|:---:|:---:|
-| 12 | 8 | 4 | 0 |
+| 13 | 8 | 5 | 0 |
 
-*Last updated: 01 Jan 2027*
+*Last updated: 02 Jan 2027*
 
 ## Approach
 
@@ -53,6 +53,7 @@ Logged in this repo (since 22 Dec 2026):
 | 30 Dec | [String Compression](https://leetcode.com/problems/string-compression/) | Two Pointers | Medium | [Code](strings/StringCompression.java) |
 | 31 Dec | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Two Pointers | Easy | [Code](arrays/MoveZeroes.java) |
 | 1 Jan | [Is Subsequence](https://leetcode.com/problems/is-subsequence/) | Two Pointers | Easy | [Code](strings/IsSubsequence.java) |
+| 2 Jan | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Two Pointers | Medium | [Code](arrays/ContainerWithMostWater.java) |
 
 ## Patterns covered
 
